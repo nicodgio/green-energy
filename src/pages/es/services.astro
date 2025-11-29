@@ -1,0 +1,1188 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { getLangFromUrl, useTranslations } from "../../i18n/utils";
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+---
+
+<Layout
+  title={t("nav.services")}
+  description="Descubre nuestros servicios de energía solar: instalación residencial, comercial, sistemas con baterías, mantenimiento y asesoría"
+>
+  <!-- Hero Section -->
+  <section
+    class="relative min-h-[70vh] flex items-center justify-center overflow-hidden"
+  >
+    <div class="absolute inset-0 z-0">
+      <div
+        class="absolute inset-0 bg-gradient-to-br from-primary-900/95 via-primary-800/90 to-dark-900/95 z-10"
+      >
+      </div>
+      <img
+        src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1920&q=80"
+        alt="Services"
+        class="w-full h-full object-cover"
+      />
+    </div>
+
+    <!-- Animated shapes -->
+    <div class="absolute inset-0 z-10 overflow-hidden">
+      <div
+        class="absolute top-20 left-10 w-72 h-72 bg-primary-500/10 rounded-full blur-3xl animate-float"
+      >
+      </div>
+      <div
+        class="absolute bottom-20 right-10 w-96 h-96 bg-secondary-500/10 rounded-full blur-3xl animate-float"
+        style="animation-delay: 2s;"
+      >
+      </div>
+    </div>
+
+    <div class="container-custom relative z-20 text-center pt-20">
+      <div class="max-w-4xl mx-auto space-y-6 animate-slide-up">
+        <!-- Badge -->
+        <div
+          class="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-5 py-2 text-white mb-4"
+        >
+          <svg
+            class="w-5 h-5 text-secondary-400"
+            fill="currentColor"
+            viewBox="0 0 20 20"
+          >
+            <path
+              fill-rule="evenodd"
+              d="M6 6V5a3 3 0 013-3h2a3 3 0 013 3v1h2a2 2 0 012 2v3.57A22.952 22.952 0 0110 13a22.95 22.95 0 01-8-1.43V8a2 2 0 012-2h2zm2-1a1 1 0 011-1h2a1 1 0 011 1v1H8V5zm1 5a1 1 0 011-1h.01a1 1 0 110 2H10a1 1 0 01-1-1z"
+              clip-rule="evenodd"></path>
+            <path
+              d="M2 13.692V16a2 2 0 002 2h12a2 2 0 002-2v-2.308A24.974 24.974 0 0110 15c-2.796 0-5.487-.46-8-1.308z"
+            ></path>
+          </svg>
+          <span class="text-sm font-semibold">Nuestros Servicios</span>
+        </div>
+
+        <h1
+          class="text-5xl md:text-6xl lg:text-7xl font-display font-bold text-white leading-tight"
+        >
+          Soluciones Completas en
+          <span
+            class="text-transparent bg-clip-text bg-gradient-to-r from-primary-400 via-secondary-400 to-primary-300"
+          >
+            Energía Solar
+          </span>
+        </h1>
+        <p
+          class="text-xl md:text-2xl text-gray-200 max-w-3xl mx-auto leading-relaxed"
+        >
+          Desde instalación residencial hasta proyectos comerciales de gran
+          escala
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service 1: Residential -->
+  <section
+    id="residential"
+    class="section-padding bg-white scroll-mt-20 relative overflow-hidden"
+  >
+    <div class="absolute inset-0 opacity-5">
+      <div
+        class="absolute top-0 right-0 w-96 h-96 bg-primary-500 rounded-full blur-3xl"
+      >
+      </div>
+    </div>
+
+    <div class="container-custom relative z-10">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div class="order-2 lg:order-1 relative">
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+            <img
+              src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=800&q=80"
+              alt="Residential Solar"
+              class="w-full h-[500px] object-cover"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-primary-900/60 to-transparent"
+            >
+            </div>
+          </div>
+          <!-- Floating Badge -->
+          <div
+            class="hidden lg:block absolute -bottom-8 -right-8 bg-white rounded-2xl p-6 shadow-2xl max-w-xs"
+          >
+            <div class="flex items-center space-x-4">
+              <div
+                class="w-16 h-16 bg-gradient-to-br from-primary-500 to-primary-700 rounded-xl flex items-center justify-center"
+              >
+                <svg
+                  class="w-8 h-8 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"
+                  ></path>
+                </svg>
+              </div>
+              <div>
+                <p class="text-3xl font-display font-bold text-primary-600">
+                  90%
+                </p>
+                <p class="text-sm text-dark-600 font-medium">Ahorro Promedio</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="order-1 lg:order-2 space-y-6">
+          <div class="inline-block">
+            <span
+              class="inline-flex items-center space-x-2 bg-primary-100 text-primary-700 px-4 py-2 rounded-full text-sm font-semibold"
+            >
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"
+                ></path>
+              </svg>
+              <span>Servicio Residencial</span>
+            </span>
+          </div>
+
+          <h2
+            class="text-4xl lg:text-5xl font-display font-bold text-dark-900 leading-tight"
+          >
+            Instalación <span class="text-primary-600">Residencial</span>
+          </h2>
+
+          <p class="text-lg text-dark-600 leading-relaxed">
+            Transforma tu hogar con energía solar limpia y reduce tu factura
+            eléctrica hasta un 90%. Diseñamos sistemas personalizados que se
+            adaptan perfectamente a las necesidades energéticas de tu familia.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div
+              class="bg-gray-50 rounded-xl p-4 border border-gray-100 hover:border-primary-200 hover:shadow-lg transition-all duration-300"
+            >
+              <div class="flex items-start space-x-3">
+                <div
+                  class="w-10 h-10 bg-primary-100 rounded-lg flex items-center justify-center flex-shrink-0"
+                >
+                  <svg
+                    class="w-5 h-5 text-primary-600"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-dark-900 mb-1">
+                    Diseño Personalizado
+                  </h4>
+                  <p class="text-sm text-dark-600">
+                    Sistema adaptado a tu consumo y espacio
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="bg-gray-50 rounded-xl p-4 border border-gray-100 hover:border-primary-200 hover:shadow-lg transition-all duration-300"
+            >
+              <div class="flex items-start space-x-3">
+                <div
+                  class="w-10 h-10 bg-primary-100 rounded-lg flex items-center justify-center flex-shrink-0"
+                >
+                  <svg
+                    class="w-5 h-5 text-primary-600"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5"
+                    ></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-dark-900 mb-1">
+                    Instalación Profesional
+                  </h4>
+                  <p class="text-sm text-dark-600">
+                    Técnicos certificados y equipos premium
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="bg-gray-50 rounded-xl p-4 border border-gray-100 hover:border-primary-200 hover:shadow-lg transition-all duration-300"
+            >
+              <div class="flex items-start space-x-3">
+                <div
+                  class="w-10 h-10 bg-primary-100 rounded-lg flex items-center justify-center flex-shrink-0"
+                >
+                  <svg
+                    class="w-5 h-5 text-primary-600"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                    ></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-dark-900 mb-1">
+                    Garantía Extendida
+                  </h4>
+                  <p class="text-sm text-dark-600">
+                    25 años en paneles, 10 en inversores
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="bg-gray-50 rounded-xl p-4 border border-gray-100 hover:border-primary-200 hover:shadow-lg transition-all duration-300"
+            >
+              <div class="flex items-start space-x-3">
+                <div
+                  class="w-10 h-10 bg-primary-100 rounded-lg flex items-center justify-center flex-shrink-0"
+                >
+                  <svg
+                    class="w-5 h-5 text-primary-600"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"
+                    ></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-dark-900 mb-1">
+                    Monitoreo en Tiempo Real
+                  </h4>
+                  <p class="text-sm text-dark-600">
+                    App móvil para control total
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-4 pt-4">
+            <a href={`/${lang}/contact`} class="btn-primary group">
+              <span>Solicitar Cotización</span>
+              <svg
+                class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+              </svg>
+            </a>
+            <a
+              href={`/${lang}/projects`}
+              class="inline-flex items-center justify-center px-8 py-4 text-base font-semibold rounded-xl bg-dark-900 text-white hover:bg-dark-800 transition-all duration-300 shadow-lg hover:shadow-xl group"
+            >
+              <span>Ver Proyectos</span>
+              <svg
+                class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service 2: Commercial -->
+  <section
+    id="commercial"
+    class="section-padding bg-gradient-to-br from-gray-50 to-gray-100 scroll-mt-20"
+  >
+    <div class="container-custom">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div class="space-y-6">
+          <div class="inline-block">
+            <span
+              class="inline-flex items-center space-x-2 bg-secondary-100 text-secondary-700 px-4 py-2 rounded-full text-sm font-semibold"
+            >
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  fill-rule="evenodd"
+                  d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z"
+                  clip-rule="evenodd"></path>
+              </svg>
+              <span>Servicio Comercial</span>
+            </span>
+          </div>
+
+          <h2
+            class="text-4xl lg:text-5xl font-display font-bold text-dark-900 leading-tight"
+          >
+            Proyectos <span class="text-secondary-600">Comerciales</span>
+          </h2>
+
+          <p class="text-lg text-dark-600 leading-relaxed">
+            Soluciones de gran escala para empresas que buscan reducir costos
+            operativos significativamente. Sistemas robustos y eficientes
+            diseñados para soportar altas demandas energéticas.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div
+              class="bg-white rounded-xl p-4 border border-gray-200 hover:border-secondary-300 hover:shadow-lg transition-all duration-300"
+            >
+              <div class="flex items-start space-x-3">
+                <div
+                  class="w-10 h-10 bg-secondary-100 rounded-lg flex items-center justify-center flex-shrink-0"
+                >
+                  <svg
+                    class="w-5 h-5 text-secondary-600"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
+                    ></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-dark-900 mb-1">
+                    Análisis Energético
+                  </h4>
+                  <p class="text-sm text-dark-600">
+                    Estudio detallado de consumo y ROI
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="bg-white rounded-xl p-4 border border-gray-200 hover:border-secondary-300 hover:shadow-lg transition-all duration-300"
+            >
+              <div class="flex items-start space-x-3">
+                <div
+                  class="w-10 h-10 bg-secondary-100 rounded-lg flex items-center justify-center flex-shrink-0"
+                >
+                  <svg
+                    class="w-5 h-5 text-secondary-600"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M7 11.5V14m0-2.5v-6a1.5 1.5 0 113 0m-3 6a1.5 1.5 0 00-3 0v2a7.5 7.5 0 0015 0v-5a1.5 1.5 0 00-3 0m-6-3V11m0-5.5v-1a1.5 1.5 0 013 0v1m0 0V11m0-5.5a1.5 1.5 0 013 0v3m0 0V11"
+                    ></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-dark-900 mb-1">
+                    Sistemas Escalables
+                  </h4>
+                  <p class="text-sm text-dark-600">
+                    Diseñados para crecer con tu negocio
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="bg-white rounded-xl p-4 border border-gray-200 hover:border-secondary-300 hover:shadow-lg transition-all duration-300"
+            >
+              <div class="flex items-start space-x-3">
+                <div
+                  class="w-10 h-10 bg-secondary-100 rounded-lg flex items-center justify-center flex-shrink-0"
+                >
+                  <svg
+                    class="w-5 h-5 text-secondary-600"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-dark-900 mb-1">
+                    Sin Interrupciones
+                  </h4>
+                  <p class="text-sm text-dark-600">Adaptados a tu operación</p>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="bg-white rounded-xl p-4 border border-gray-200 hover:border-secondary-300 hover:shadow-lg transition-all duration-300"
+            >
+              <div class="flex items-start space-x-3">
+                <div
+                  class="w-10 h-10 bg-secondary-100 rounded-lg flex items-center justify-center flex-shrink-0"
+                >
+                  <svg
+                    class="w-5 h-5 text-secondary-600"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"
+                    ></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-dark-900 mb-1">
+                    Financiamiento Flexible
+                  </h4>
+                  <p class="text-sm text-dark-600">
+                    Opciones de pago adaptadas
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-4 pt-4">
+            <a href={`/${lang}/contact`} class="btn-primary group">
+              <span>Solicitar Cotización</span>
+              <svg
+                class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+              </svg>
+            </a>
+            <a
+              href={`/${lang}/projects`}
+              class="inline-flex items-center justify-center px-8 py-4 text-base font-semibold rounded-xl bg-dark-900 text-white hover:bg-dark-800 transition-all duration-300 shadow-lg hover:shadow-xl group"
+            >
+              <span>Ver Casos de Éxito</span>
+              <svg
+                class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+            <img
+              src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?w=800&q=80"
+              alt="Commercial Solar"
+              class="w-full h-[500px] object-cover"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-secondary-900/60 to-transparent"
+            >
+            </div>
+          </div>
+          <!-- Floating Badge -->
+          <div
+            class="hidden lg:block absolute -bottom-8 -left-8 bg-white rounded-2xl p-6 shadow-2xl max-w-xs"
+          >
+            <div class="flex items-center space-x-4">
+              <div
+                class="w-16 h-16 bg-gradient-to-br from-secondary-500 to-secondary-700 rounded-xl flex items-center justify-center"
+              >
+                <svg
+                  class="w-8 h-8 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"
+                  ></path>
+                </svg>
+              </div>
+              <div>
+                <p class="text-3xl font-display font-bold text-secondary-600">
+                  100kW+
+                </p>
+                <p class="text-sm text-dark-600 font-medium">
+                  Capacidad Máxima
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service 3: Battery Systems -->
+  <section
+    id="batteries"
+    class="section-padding bg-white scroll-mt-20 relative overflow-hidden"
+  >
+    <div class="absolute inset-0 opacity-5">
+      <div
+        class="absolute bottom-0 left-0 w-96 h-96 bg-secondary-500 rounded-full blur-3xl"
+      >
+      </div>
+    </div>
+
+    <div class="container-custom relative z-10">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div class="order-2 lg:order-1 relative">
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+            <img
+              src="https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?w=800&q=80"
+              alt="Battery Systems"
+              class="w-full h-[500px] object-cover"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-primary-900/60 to-transparent"
+            >
+            </div>
+          </div>
+          <!-- Floating Badge -->
+          <div
+            class="hidden lg:block absolute -top-8 -right-8 bg-white rounded-2xl p-6 shadow-2xl max-w-xs"
+          >
+            <div class="flex items-center space-x-4">
+              <div
+                class="w-16 h-16 bg-gradient-to-br from-primary-500 to-primary-700 rounded-xl flex items-center justify-center"
+              >
+                <svg
+                  class="w-8 h-8 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                </svg>
+              </div>
+              <div>
+                <p class="text-3xl font-display font-bold text-primary-600">
+                  24/7
+                </p>
+                <p class="text-sm text-dark-600 font-medium">
+                  Energía Continua
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="order-1 lg:order-2 space-y-6">
+          <div class="inline-block">
+            <span
+              class="inline-flex items-center space-x-2 bg-primary-100 text-primary-700 px-4 py-2 rounded-full text-sm font-semibold"
+            >
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M11 3a1 1 0 10-2 0v1a1 1 0 102 0V3zM15.657 5.757a1 1 0 00-1.414-1.414l-.707.707a1 1 0 001.414 1.414l.707-.707zM18 10a1 1 0 01-1 1h-1a1 1 0 110-2h1a1 1 0 011 1zM5.05 6.464A1 1 0 106.464 5.05l-.707-.707a1 1 0 00-1.414 1.414l.707.707zM5 10a1 1 0 01-1 1H3a1 1 0 110-2h1a1 1 0 011 1zM8 16v-1h4v1a2 2 0 11-4 0zM12 14c.015-.34.208-.646.477-.859a4 4 0 10-4.954 0c.27.213.462.519.476.859h4.002z"
+                ></path>
+              </svg>
+              <span>Sistemas Avanzados</span>
+            </span>
+          </div>
+
+          <h2
+            class="text-4xl lg:text-5xl font-display font-bold text-dark-900 leading-tight"
+          >
+            Sistemas con <span class="text-primary-600">Baterías</span>
+          </h2>
+
+          <p class="text-lg text-dark-600 leading-relaxed">
+            Independencia energética total con nuestros sistemas de
+            almacenamiento. Energía disponible 24/7, incluso durante apagones y
+            en horarios sin sol. La solución perfecta para zonas con cortes
+            frecuentes.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div
+              class="bg-gray-50 rounded-xl p-4 border border-gray-100 hover:border-primary-200 hover:shadow-lg transition-all duration-300"
+            >
+              <div class="flex items-start space-x-3">
+                <div
+                  class="w-10 h-10 bg-primary-100 rounded-lg flex items-center justify-center flex-shrink-0"
+                >
+                  <svg
+                    class="w-5 h-5 text-primary-600"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"
+                    ></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-dark-900 mb-1">
+                    Baterías de Litio
+                  </h4>
+                  <p class="text-sm text-dark-600">
+                    Tecnología premium de larga duración
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="bg-gray-50 rounded-xl p-4 border border-gray-100 hover:border-primary-200 hover:shadow-lg transition-all duration-300"
+            >
+              <div class="flex items-start space-x-3">
+                <div
+                  class="w-10 h-10 bg-primary-100 rounded-lg flex items-center justify-center flex-shrink-0"
+                >
+                  <svg
+                    class="w-5 h-5 text-primary-600"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-dark-900 mb-1">
+                    Respaldo Automático
+                  </h4>
+                  <p class="text-sm text-dark-600">Conmutación instantánea</p>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="bg-gray-50 rounded-xl p-4 border border-gray-100 hover:border-primary-200 hover:shadow-lg transition-all duration-300"
+            >
+              <div class="flex items-start space-x-3">
+                <div
+                  class="w-10 h-10 bg-primary-100 rounded-lg flex items-center justify-center flex-shrink-0"
+                >
+                  <svg
+                    class="w-5 h-5 text-primary-600"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"
+                    ></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-dark-900 mb-1">
+                    Gestión Inteligente
+                  </h4>
+                  <p class="text-sm text-dark-600">Optimización automática</p>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="bg-gray-50 rounded-xl p-4 border border-gray-100 hover:border-primary-200 hover:shadow-lg transition-all duration-300"
+            >
+              <div class="flex items-start space-x-3">
+                <div
+                  class="w-10 h-10 bg-primary-100 rounded-lg flex items-center justify-center flex-shrink-0"
+                >
+                  <svg
+                    class="w-5 h-5 text-primary-600"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"
+                    ></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-dark-900 mb-1">Modular</h4>
+                  <p class="text-sm text-dark-600">Amplía según necesites</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-4 pt-4">
+            <a href={`/${lang}/contact`} class="btn-primary group">
+              <span>Solicitar Cotización</span>
+              <svg
+                class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service 4 & 5: Maintenance and Consulting -->
+  <section class="section-padding bg-gradient-to-br from-gray-50 to-gray-100">
+    <div class="container-custom">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <div class="inline-block mb-4">
+          <span
+            class="inline-flex items-center space-x-2 bg-white px-4 py-2 rounded-full text-sm font-semibold text-primary-700 shadow-sm"
+          >
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+              <path
+                fill-rule="evenodd"
+                d="M6 6V5a3 3 0 013-3h2a3 3 0 013 3v1h2a2 2 0 012 2v3.57A22.952 22.952 0 0110 13a22.95 22.95 0 01-8-1.43V8a2 2 0 012-2h2zm2-1a1 1 0 011-1h2a1 1 0 011 1v1H8V5zm1 5a1 1 0 011-1h.01a1 1 0 110 2H10a1 1 0 01-1-1z"
+                clip-rule="evenodd"></path>
+              <path
+                d="M2 13.692V16a2 2 0 002 2h12a2 2 0 002-2v-2.308A24.974 24.974 0 0110 15c-2.796 0-5.487-.46-8-1.308z"
+              ></path>
+            </svg>
+            <span>Servicios Adicionales</span>
+          </span>
+        </div>
+        <h2
+          class="text-4xl lg:text-5xl font-display font-bold text-dark-900 mb-6"
+        >
+          Soporte Completo para Tu Sistema
+        </h2>
+        <p class="text-lg text-dark-600">
+          Mantenimiento profesional y asesoría experta para maximizar tu
+          inversión
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Maintenance -->
+        <div
+          id="maintenance"
+          class="group bg-white rounded-3xl p-8 lg:p-10 shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-primary-200 scroll-mt-20 relative overflow-hidden"
+        >
+          <div
+            class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-primary-100 to-transparent rounded-bl-full opacity-50"
+          >
+          </div>
+
+          <div class="relative z-10">
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-primary-500 to-primary-700 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg"
+            >
+              <svg
+                class="w-8 h-8 text-white"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"
+                ></path>
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+              </svg>
+            </div>
+
+            <h3 class="text-3xl font-display font-bold text-dark-900 mb-4">
+              Mantenimiento Profesional
+            </h3>
+            <p class="text-dark-600 mb-8 text-lg">
+              Mantén tu sistema operando al máximo rendimiento con nuestro
+              servicio de mantenimiento preventivo y correctivo.
+            </p>
+
+            <div class="space-y-3 mb-8">
+              <div class="flex items-center">
+                <svg
+                  class="w-5 h-5 text-primary-600 mr-3 flex-shrink-0"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span class="text-dark-600 font-medium"
+                  >Limpieza profesional de paneles</span
+                >
+              </div>
+              <div class="flex items-center">
+                <svg
+                  class="w-5 h-5 text-primary-600 mr-3 flex-shrink-0"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span class="text-dark-600 font-medium"
+                  >Revisión completa de conexiones</span
+                >
+              </div>
+              <div class="flex items-center">
+                <svg
+                  class="w-5 h-5 text-primary-600 mr-3 flex-shrink-0"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span class="text-dark-600 font-medium"
+                  >Monitoreo de rendimiento</span
+                >
+              </div>
+              <div class="flex items-center">
+                <svg
+                  class="w-5 h-5 text-primary-600 mr-3 flex-shrink-0"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span class="text-dark-600 font-medium"
+                  >Reporte detallado de diagnóstico</span
+                >
+              </div>
+            </div>
+
+            <a
+              href={`/${lang}/contact`}
+              class="btn-secondary w-full text-center group"
+            >
+              <span>Agendar Mantenimiento</span>
+              <svg
+                class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Consulting -->
+        <div
+          id="consulting"
+          class="group bg-white rounded-3xl p-8 lg:p-10 shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-secondary-200 scroll-mt-20 relative overflow-hidden"
+        >
+          <div
+            class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-secondary-100 to-transparent rounded-bl-full opacity-50"
+          >
+          </div>
+
+          <div class="relative z-10">
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-secondary-500 to-secondary-700 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg"
+            >
+              <svg
+                class="w-8 h-8 text-white"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                ></path>
+              </svg>
+            </div>
+
+            <h3 class="text-3xl font-display font-bold text-dark-900 mb-4">
+              Asesoría y Diseño
+            </h3>
+            <p class="text-dark-600 mb-8 text-lg">
+              Expertos en energía solar que te guían en cada paso, desde el
+              diseño hasta la implementación de tu proyecto.
+            </p>
+
+            <div class="space-y-3 mb-8">
+              <div class="flex items-center">
+                <svg
+                  class="w-5 h-5 text-secondary-600 mr-3 flex-shrink-0"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span class="text-dark-600 font-medium"
+                  >Estudio completo de viabilidad</span
+                >
+              </div>
+              <div class="flex items-center">
+                <svg
+                  class="w-5 h-5 text-secondary-600 mr-3 flex-shrink-0"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span class="text-dark-600 font-medium"
+                  >Cálculo detallado de ROI</span
+                >
+              </div>
+              <div class="flex items-center">
+                <svg
+                  class="w-5 h-5 text-secondary-600 mr-3 flex-shrink-0"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span class="text-dark-600 font-medium"
+                  >Diseño técnico personalizado</span
+                >
+              </div>
+              <div class="flex items-center">
+                <svg
+                  class="w-5 h-5 text-secondary-600 mr-3 flex-shrink-0"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span class="text-dark-600 font-medium"
+                  >Gestión completa de permisos</span
+                >
+              </div>
+            </div>
+
+            <a
+              href={`/${lang}/contact`}
+              class="btn-secondary w-full text-center group"
+            >
+              <span>Agendar Consulta</span>
+              <svg
+                class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section
+    class="section-padding gradient-green text-white relative overflow-hidden"
+  >
+    <div class="absolute inset-0 opacity-10">
+      <div
+        class="absolute top-0 left-0 w-96 h-96 bg-white rounded-full blur-3xl animate-float"
+      >
+      </div>
+      <div
+        class="absolute bottom-0 right-0 w-96 h-96 bg-white rounded-full blur-3xl animate-float"
+        style="animation-delay: 2s;"
+      >
+      </div>
+      <div
+        class="absolute top-1/2 left-1/2 w-64 h-64 bg-white rounded-full blur-3xl animate-float"
+        style="animation-delay: 4s;"
+      >
+      </div>
+    </div>
+
+    <div class="container-custom text-center relative z-10">
+      <div class="max-w-3xl mx-auto space-y-8">
+        <h2 class="text-4xl lg:text-6xl font-display font-bold leading-tight">
+          ¿Cuál es el Servicio Ideal para Ti?
+        </h2>
+        <p class="text-xl md:text-2xl text-gray-100 leading-relaxed">
+          Agenda una consulta gratuita y descubre la mejor solución solar para
+          tus necesidades
+        </p>
+        <div
+          class="flex flex-col sm:flex-row gap-4 justify-center items-center pt-6"
+        >
+          <a
+            href={`/${lang}/contact`}
+            class="btn-primary bg-white text-primary-600 hover:bg-gray-100 text-lg px-10 py-5 w-full sm:w-auto group shadow-2xl"
+          >
+            <span>Agendar Consulta Gratis</span>
+            <svg
+              class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+            </svg>
+          </a>
+          <a
+            href={`/${lang}/projects`}
+            class="btn-outline border-white text-white hover:bg-white hover:text-primary-600 text-lg px-10 py-5 w-full sm:w-auto"
+          >
+            Ver Proyectos
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0px) translateX(0px);
+    }
+    50% {
+      transform: translateY(-20px) translateX(20px);
+    }
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+</style>

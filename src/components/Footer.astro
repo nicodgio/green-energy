@@ -1,0 +1,118 @@
+---
+import { getLangFromUrl, useTranslations } from '../i18n/utils';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="bg-dark-900 text-white">
+  <div class="container-custom py-16">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+      <div class="space-y-4">
+        <a href={`/${lang}/`} class="inline-block">
+          <img 
+            src="/imgs/energiaverde.svg" 
+            alt="Energía Verde Nayarit" 
+            class="h-20 w-auto"
+          />
+        </a>
+        <p class="text-dark-300 text-sm leading-relaxed">
+          {lang === 'es' 
+            ? 'Soluciones integrales en energía solar renovable. Comprometidos con un futuro más limpio y sostenible.'
+            : 'Comprehensive renewable solar energy solutions. Committed to a cleaner and more sustainable future.'}
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-display font-semibold mb-4">
+          {lang === 'es' ? 'Enlaces Rápidos' : 'Quick Links'}
+        </h3>
+        <ul class="space-y-3">
+          <li><a href={`/${lang}/`} class="text-dark-300 hover:text-primary-500 transition-colors duration-300">{t('nav.home')}</a></li>
+          <li><a href={`/${lang}/about`} class="text-dark-300 hover:text-primary-500 transition-colors duration-300">{t('nav.about')}</a></li>
+          <li><a href={`/${lang}/projects`} class="text-dark-300 hover:text-primary-500 transition-colors duration-300">{t('nav.projects')}</a></li>
+          <li><a href={`/${lang}/services`} class="text-dark-300 hover:text-primary-500 transition-colors duration-300">{t('nav.services')}</a></li>
+          <li><a href={`/${lang}/contact`} class="text-dark-300 hover:text-primary-500 transition-colors duration-300">{t('nav.contact')}</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-display font-semibold mb-4">
+          {lang === 'es' ? 'Servicios' : 'Services'}
+        </h3>
+        <ul class="space-y-3">
+          <li><a href={`/${lang}/services#residential`} class="text-dark-300 hover:text-primary-500 transition-colors duration-300">
+            {lang === 'es' ? 'Instalación Residencial' : 'Residential Installation'}
+          </a></li>
+          <li><a href={`/${lang}/services#commercial`} class="text-dark-300 hover:text-primary-500 transition-colors duration-300">
+            {lang === 'es' ? 'Proyectos Comerciales' : 'Commercial Projects'}
+          </a></li>
+          <li><a href={`/${lang}/services#batteries`} class="text-dark-300 hover:text-primary-500 transition-colors duration-300">
+            {lang === 'es' ? 'Sistemas con Baterías' : 'Battery Systems'}
+          </a></li>
+          <li><a href={`/${lang}/services#maintenance`} class="text-dark-300 hover:text-primary-500 transition-colors duration-300">
+            {lang === 'es' ? 'Mantenimiento' : 'Maintenance'}
+          </a></li>
+          <li><a href={`/${lang}/services#consulting`} class="text-dark-300 hover:text-primary-500 transition-colors duration-300">
+            {lang === 'es' ? 'Asesoría y Diseño' : 'Consulting & Design'}
+          </a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-display font-semibold mb-4">
+          {lang === 'es' ? 'Contacto' : 'Contact'}
+        </h3>
+        <ul class="space-y-3">
+          <li class="flex items-start space-x-3">
+            <svg class="w-5 h-5 text-primary-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+            <span class="text-dark-300 text-sm">Santiago de Compostela 9<br/>63737 San José del Valle<br/>Nayarit, México</span>
+          </li>
+          <li class="flex items-center space-x-3">
+            <svg class="w-5 h-5 text-primary-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+            </svg>
+            <a href="tel:+523221234567" class="text-dark-300 text-sm hover:text-primary-500 transition-colors">+52 322 123 4567</a>
+          </li>
+          <li class="flex items-center space-x-3">
+            <svg class="w-5 h-5 text-primary-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+            <a href="mailto:contacto@greenenergy.com" class="text-dark-300 text-sm hover:text-primary-500 transition-colors">contacto@greenenergy.com</a>
+          </li>
+          <li class="flex items-center space-x-3">
+            <svg class="w-5 h-5 text-primary-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+            <span class="text-dark-300 text-sm">
+              {lang === 'es' ? 'Lun - Vie: 8:00 - 18:00' : 'Mon - Fri: 8:00 AM - 6:00 PM'}
+            </span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="border-t border-dark-800">
+    <div class="container-custom py-6">
+      <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+        <p class="text-dark-400 text-sm text-center md:text-left">
+          © {currentYear} Energía Verde Nayarit. {lang === 'es' ? 'Todos los derechos reservados.' : 'All rights reserved.'}
+        </p>
+        <div class="flex space-x-6 text-sm">
+          <a href="#" class="text-dark-400 hover:text-primary-500 transition-colors duration-300">
+            {lang === 'es' ? 'Política de Privacidad' : 'Privacy Policy'}
+          </a>
+          <a href="#" class="text-dark-400 hover:text-primary-500 transition-colors duration-300">
+            {lang === 'es' ? 'Términos y Condiciones' : 'Terms & Conditions'}
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>

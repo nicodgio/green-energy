@@ -1,0 +1,832 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getLangFromUrl, useTranslations } from '../../i18n/utils';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+---
+
+<Layout title={t('nav.home')}>
+  <!-- Hero Section -->
+  <section class="relative min-h-screen flex items-center justify-center overflow-hidden pb-20 md:pb-0">
+    <!-- Background with overlay -->
+    <div class="absolute inset-0 z-0">
+      <div class="absolute inset-0 bg-gradient-to-br from-primary-900/95 via-primary-800/90 to-dark-900/95 z-10"></div>
+      <img 
+        src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1920&q=80" 
+        alt="Solar Panels" 
+        class="w-full h-full object-cover"
+      />
+    </div>
+
+    <!-- Animated shapes -->
+    <div class="absolute inset-0 z-10 overflow-hidden">
+      <div class="absolute top-20 left-10 w-72 h-72 bg-primary-500/10 rounded-full blur-3xl animate-float"></div>
+      <div class="absolute bottom-20 right-10 w-96 h-96 bg-secondary-500/10 rounded-full blur-3xl animate-float" style="animation-delay: 2s;"></div>
+      <div class="absolute top-1/2 left-1/2 w-64 h-64 bg-primary-400/10 rounded-full blur-3xl animate-float" style="animation-delay: 4s;"></div>
+    </div>
+
+    <!-- Content -->
+    <div class="container-custom relative z-20 text-center pt-32 md:pt-20">
+      <div class="max-w-4xl mx-auto space-y-8 animate-slide-up">
+        <!-- Badge -->
+        <div class="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-5 py-2 text-white">
+          <svg class="w-5 h-5 text-secondary-400" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+          </svg>
+          <span class="text-sm font-semibold">Leader in Renewable Solar Energy</span>
+        </div>
+
+        <h1 class="text-5xl md:text-6xl lg:text-7xl font-display font-bold text-white leading-tight">
+          Solar Energy for a
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-400 via-secondary-400 to-primary-300">
+            Sustainable Future
+          </span>
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-200 max-w-3xl mx-auto leading-relaxed">
+          We transform the sun's energy into efficient and sustainable solutions for your home or business. Save up to 90% on your electricity bill.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center pt-6">
+          <a href={`/${lang}/contact`} class="btn-primary text-lg px-8 py-4 w-full sm:w-auto group">
+            <span>Request Free Quote</span>
+            <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+            </svg>
+          </a>
+          <a href={`/${lang}/projects`} class="btn-outline text-lg px-8 py-4 w-full sm:w-auto group">
+            <span>View Projects</span>
+            <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Key Features -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-12 max-w-4xl mx-auto">
+          <div class="flex items-center justify-center space-x-3 bg-white/5 backdrop-blur-sm rounded-xl p-4 border border-white/10">
+            <svg class="w-8 h-8 text-secondary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+            <span class="text-white font-semibold">25 Year Warranty</span>
+          </div>
+          <div class="flex items-center justify-center space-x-3 bg-white/5 backdrop-blur-sm rounded-xl p-4 border border-white/10">
+            <svg class="w-8 h-8 text-secondary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"/>
+            </svg>
+            <span class="text-white font-semibold">Financing Available</span>
+          </div>
+          <div class="flex items-center justify-center space-x-3 bg-white/5 backdrop-blur-sm rounded-xl p-4 border border-white/10">
+            <svg class="w-8 h-8 text-secondary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+            </svg>
+            <span class="text-white font-semibold">Quick Installation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="section-padding bg-white relative overflow-hidden">
+    <div class="absolute inset-0 opacity-5">
+      <div class="absolute top-0 right-0 w-96 h-96 bg-primary-500 rounded-full blur-3xl"></div>
+      <div class="absolute bottom-0 left-0 w-96 h-96 bg-secondary-500 rounded-full blur-3xl"></div>
+    </div>
+    
+    <div class="container-custom relative z-10">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 lg:gap-12">
+        <div class="text-center space-y-3 group">
+          <div class="flex justify-center mb-4">
+            <div class="w-20 h-20 bg-gradient-to-br from-primary-500 to-primary-700 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg">
+              <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+          </div>
+          <div class="text-5xl lg:text-6xl font-display font-bold text-primary-600 group-hover:scale-110 transition-transform duration-300">
+            500+
+          </div>
+          <p class="text-dark-600 font-medium text-lg">Completed Projects</p>
+        </div>
+        
+        <div class="text-center space-y-3 group">
+          <div class="flex justify-center mb-4">
+            <div class="w-20 h-20 bg-gradient-to-br from-secondary-500 to-secondary-700 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg">
+              <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+          </div>
+          <div class="text-5xl lg:text-6xl font-display font-bold text-primary-600 group-hover:scale-110 transition-transform duration-300">
+            15+
+          </div>
+          <p class="text-dark-600 font-medium text-lg">Years of Experience</p>
+        </div>
+        
+        <div class="text-center space-y-3 group">
+          <div class="flex justify-center mb-4">
+            <div class="w-20 h-20 bg-gradient-to-br from-primary-500 to-primary-700 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg">
+              <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+              </svg>
+            </div>
+          </div>
+          <div class="text-5xl lg:text-6xl font-display font-bold text-primary-600 group-hover:scale-110 transition-transform duration-300">
+            50MW
+          </div>
+          <p class="text-dark-600 font-medium text-lg">Energy Generated</p>
+        </div>
+        
+        <div class="text-center space-y-3 group">
+          <div class="flex justify-center mb-4">
+            <div class="w-20 h-20 bg-gradient-to-br from-secondary-500 to-secondary-700 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg">
+              <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5"/>
+              </svg>
+            </div>
+          </div>
+          <div class="text-5xl lg:text-6xl font-display font-bold text-primary-600 group-hover:scale-110 transition-transform duration-300">
+            98%
+          </div>
+          <p class="text-dark-600 font-medium text-lg">Satisfied Customers</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Preview Section -->
+  <section class="section-padding bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-5">
+      <div class="absolute -top-20 -left-20 w-96 h-96 bg-primary-500 rounded-full blur-3xl"></div>
+      <div class="absolute -bottom-20 -right-20 w-96 h-96 bg-secondary-500 rounded-full blur-3xl"></div>
+    </div>
+
+    <div class="container-custom relative z-10">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <!-- Image Side -->
+        <div class="relative">
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+            <img 
+              src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=80" 
+              alt="Green Energy Team" 
+              class="w-full h-[600px] object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-primary-900/60 to-transparent"></div>
+          </div>
+          <!-- Floating Card -->
+          <div class="hidden lg:block absolute -bottom-8 -right-8 bg-white rounded-2xl p-6 shadow-2xl max-w-xs">
+            <div class="flex items-center space-x-4">
+              <div class="w-16 h-16 bg-gradient-to-br from-primary-500 to-primary-700 rounded-xl flex items-center justify-center">
+                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-3xl font-display font-bold text-primary-600">90%</p>
+                <p class="text-sm text-dark-600 font-medium">Average Savings</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content Side -->
+        <div class="space-y-6">
+          <div class="inline-block">
+            <span class="inline-flex items-center space-x-2 bg-primary-100 text-primary-700 px-4 py-2 rounded-full text-sm font-semibold">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/>
+              </svg>
+              <span>About Us</span>
+            </span>
+          </div>
+
+          <h2 class="text-4xl lg:text-5xl font-display font-bold text-dark-900 leading-tight">
+            Solar Energy Experts Since <span class="text-primary-600">2009</span>
+          </h2>
+
+          <p class="text-lg text-dark-600 leading-relaxed">
+            We are a leading company in photovoltaic solar energy solutions in Mexico. With over 15 years of experience, we've helped hundreds of families and businesses reduce their energy costs while contributing to environmental care.
+          </p>
+
+          <div class="space-y-4">
+            <div class="flex items-start space-x-4">
+              <div class="w-12 h-12 bg-primary-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-dark-900 mb-2">Certified Quality</h3>
+                <p class="text-dark-600">Solar panels from leading brands with international certifications and extended warranty.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-4">
+              <div class="w-12 h-12 bg-primary-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-dark-900 mb-2">Professional Team</h3>
+                <p class="text-dark-600">Certified engineers and specialized technicians in installation and maintenance.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-4">
+              <div class="w-12 h-12 bg-primary-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-dark-900 mb-2">24/7 Support</h3>
+                <p class="text-dark-600">Continuous monitoring and customer service available every day.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-6">
+            <a href={`/${lang}/about`} class="btn-primary text-lg group">
+              <span>Learn More</span>
+              <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section-padding bg-white">
+    <div class="container-custom">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <div class="inline-block mb-4">
+          <span class="inline-flex items-center space-x-2 bg-primary-100 text-primary-700 px-4 py-2 rounded-full text-sm font-semibold">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clip-rule="evenodd"/>
+            </svg>
+            <span>Our Services</span>
+          </span>
+        </div>
+        <h2 class="text-4xl lg:text-5xl font-display font-bold text-dark-900 mb-6">
+          Comprehensive Solar Energy Solutions
+        </h2>
+        <p class="text-lg text-dark-600">
+          We design and install customized photovoltaic systems for every need
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Service Card 1 -->
+        <div class="group bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-primary-200 relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-primary-100 to-transparent rounded-bl-full opacity-50"></div>
+          
+          <div class="relative z-10">
+            <div class="w-16 h-16 bg-gradient-to-br from-primary-500 to-primary-700 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+              </svg>
+            </div>
+            <h3 class="text-2xl font-display font-bold text-dark-900 mb-4">
+              Residential Installation
+            </h3>
+            <p class="text-dark-600 mb-6 leading-relaxed">
+              Customized solar systems for your home. Reduce up to 90% of your electricity bill with state-of-the-art technology.
+            </p>
+            <ul class="space-y-3 mb-6">
+              <li class="flex items-center text-dark-600">
+                <svg class="w-5 h-5 text-primary-600 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                </svg>
+                Personalized design
+              </li>
+              <li class="flex items-center text-dark-600">
+                <svg class="w-5 h-5 text-primary-600 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                </svg>
+                Certified installation
+              </li>
+              <li class="flex items-center text-dark-600">
+                <svg class="w-5 h-5 text-primary-600 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                </svg>
+                25-year warranty
+              </li>
+            </ul>
+            <a href={`/${lang}/services#residential`} class="inline-flex items-center text-primary-600 font-semibold group-hover:gap-2 transition-all duration-300">
+              Learn more
+              <svg class="w-5 h-5 ml-1 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="group bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-secondary-200 relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-secondary-100 to-transparent rounded-bl-full opacity-50"></div>
+          
+          <div class="relative z-10">
+            <div class="w-16 h-16 bg-gradient-to-br from-secondary-500 to-secondary-700 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+              </svg>
+            </div>
+            <h3 class="text-2xl font-display font-bold text-dark-900 mb-4">
+              Commercial Projects
+            </h3>
+            <p class="text-dark-600 mb-6 leading-relaxed">
+              Large-scale solutions for businesses. Improve your profitability by significantly reducing operating costs.
+            </p>
+            <ul class="space-y-3 mb-6">
+              <li class="flex items-center text-dark-600">
+                <svg class="w-5 h-5 text-secondary-600 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                </svg>
+                ROI analysis
+              </li>
+              <li class="flex items-center text-dark-600">
+                <svg class="w-5 h-5 text-secondary-600 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                </svg>
+                Flexible financing
+              </li>
+              <li class="flex items-center text-dark-600">
+                <svg class="w-5 h-5 text-secondary-600 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                </svg>
+                Maintenance included
+              </li>
+            </ul>
+            <a href={`/${lang}/services#commercial`} class="inline-flex items-center text-secondary-600 font-semibold group-hover:gap-2 transition-all duration-300">
+              Learn more
+              <svg class="w-5 h-5 ml-1 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="group bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-primary-200 relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-primary-100 to-transparent rounded-bl-full opacity-50"></div>
+          
+          <div class="relative z-10">
+            <div class="w-16 h-16 bg-gradient-to-br from-primary-500 to-primary-700 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/>
+              </svg>
+            </div>
+            <h3 class="text-2xl font-display font-bold text-dark-900 mb-4">
+              Battery Systems
+            </h3>
+            <p class="text-dark-600 mb-6 leading-relaxed">
+              Energy storage for total independence. 24/7 power available, even without grid connection.
+            </p>
+            <ul class="space-y-3 mb-6">
+              <li class="flex items-center text-dark-600">
+                <svg class="w-5 h-5 text-primary-600 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                </svg>
+                Energy autonomy
+              </li>
+              <li class="flex items-center text-dark-600">
+                <svg class="w-5 h-5 text-primary-600 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                </svg>
+                Blackout backup
+              </li>
+              <li class="flex items-center text-dark-600">
+                <svg class="w-5 h-5 text-primary-600 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                </svg>
+                Lithium batteries
+              </li>
+            </ul>
+            <a href={`/${lang}/services#batteries`} class="inline-flex items-center text-primary-600 font-semibold group-hover:gap-2 transition-all duration-300">
+              Learn more
+              <svg class="w-5 h-5 ml-1 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-12">
+        <a href={`/${lang}/services`} class="btn-primary text-lg group">
+          <span>View All Services</span>
+          <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section-padding bg-gradient-to-br from-gray-50 to-gray-100">
+    <div class="container-custom">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <div class="inline-block mb-4">
+          <span class="inline-flex items-center space-x-2 bg-secondary-100 text-secondary-700 px-4 py-2 rounded-full text-sm font-semibold">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 12H4l4-8 3 6 2-4 3 6z" clip-rule="evenodd"/>
+            </svg>
+            <span>Our Projects</span>
+          </span>
+        </div>
+        <h2 class="text-4xl lg:text-5xl font-display font-bold text-dark-900 mb-6">
+          Recent Success Stories
+        </h2>
+        <p class="text-lg text-dark-600">
+          Discover some of our most outstanding projects and the results obtained
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Project 1 -->
+        <div class="group relative overflow-hidden rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500">
+          <div class="aspect-[4/5] overflow-hidden">
+            <img 
+              src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=800&q=80" 
+              alt="Residential Project" 
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+            />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-900 via-dark-900/60 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-300"></div>
+          <div class="absolute inset-0 p-8 flex flex-col justify-end">
+            <span class="inline-block w-fit px-4 py-1.5 bg-primary-600 rounded-full text-sm font-semibold mb-4 text-white">Residential</span>
+            <h3 class="text-2xl lg:text-3xl font-display font-bold mb-3 text-white">Modern Solar Home</h3>
+            <p class="text-gray-200 mb-4 leading-relaxed">8kW photovoltaic system with 85% savings in annual electricity consumption.</p>
+            <div class="flex items-center justify-between pt-4 border-t border-white/20">
+              <div class="text-white">
+                <p class="text-sm text-gray-300">Capacity</p>
+                <p class="text-xl font-bold">8 kW</p>
+              </div>
+              <a href={`/${lang}/projects`} class="inline-flex items-center text-primary-400 font-semibold hover:gap-2 transition-all duration-300">
+                View more
+                <svg class="w-5 h-5 ml-1 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="group relative overflow-hidden rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500">
+          <div class="aspect-[4/5] overflow-hidden">
+            <img 
+              src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?w=800&q=80" 
+              alt="Commercial Project" 
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+            />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-900 via-dark-900/60 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-300"></div>
+          <div class="absolute inset-0 p-8 flex flex-col justify-end">
+            <span class="inline-block w-fit px-4 py-1.5 bg-secondary-600 rounded-full text-sm font-semibold mb-4 text-white">Commercial</span>
+            <h3 class="text-2xl lg:text-3xl font-display font-bold mb-3 text-white">Industrial Center</h3>
+            <p class="text-gray-200 mb-4 leading-relaxed">150kW installation for industrial plant with 70% cost reduction.</p>
+            <div class="flex items-center justify-between pt-4 border-t border-white/20">
+              <div class="text-white">
+                <p class="text-sm text-gray-300">Capacity</p>
+                <p class="text-xl font-bold">150 kW</p>
+              </div>
+              <a href={`/${lang}/projects`} class="inline-flex items-center text-secondary-400 font-semibold hover:gap-2 transition-all duration-300">
+                View more
+                <svg class="w-5 h-5 ml-1 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="group relative overflow-hidden rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500">
+          <div class="aspect-[4/5] overflow-hidden">
+            <img 
+              src="https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?w=800&q=80" 
+              alt="Battery Project" 
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+            />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-900 via-dark-900/60 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-300"></div>
+          <div class="absolute inset-0 p-8 flex flex-col justify-end">
+            <span class="inline-block w-fit px-4 py-1.5 bg-primary-600 rounded-full text-sm font-semibold mb-4 text-white">Hybrid</span>
+            <h3 class="text-2xl lg:text-3xl font-display font-bold mb-3 text-white">Self-Sufficient Home</h3>
+            <p class="text-gray-200 mb-4 leading-relaxed">12kW hybrid system with lithium batteries for total energy independence.</p>
+            <div class="flex items-center justify-between pt-4 border-t border-white/20">
+              <div class="text-white">
+                <p class="text-sm text-gray-300">Capacity</p>
+                <p class="text-xl font-bold">12 kW</p>
+              </div>
+              <a href={`/${lang}/projects`} class="inline-flex items-center text-primary-400 font-semibold hover:gap-2 transition-all duration-300">
+                View more
+                <svg class="w-5 h-5 ml-1 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-12">
+        <a href={`/${lang}/projects`} class="btn-secondary text-lg group">
+          <span>View All Projects</span>
+          <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section-padding bg-white">
+    <div class="container-custom">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <div class="inline-block mb-4">
+          <span class="inline-flex items-center space-x-2 bg-secondary-100 text-secondary-700 px-4 py-2 rounded-full text-sm font-semibold">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z"/>
+            </svg>
+            <span>Testimonials</span>
+          </span>
+        </div>
+        <h2 class="text-4xl lg:text-5xl font-display font-bold text-dark-900 mb-6">
+          What Our Customers Say
+        </h2>
+        <p class="text-lg text-dark-600">
+          Our customer satisfaction is our best calling card
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Testimonial 1 -->
+        <div class="bg-gradient-to-br from-gray-50 to-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100">
+          <div class="flex items-center mb-6">
+            {[...Array(5)].map(() => (
+              <svg class="w-5 h-5 text-secondary-400" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+              </svg>
+            ))}
+          </div>
+          <p class="text-dark-700 mb-8 leading-relaxed text-lg italic">
+            "Excellent service from the start. We reduced our electricity bill by 80% and the investment is paying for itself. Totally recommended."
+          </p>
+          <div class="flex items-center pt-6 border-t border-gray-200">
+            <div class="w-14 h-14 bg-gradient-to-br from-primary-500 to-primary-700 rounded-2xl flex items-center justify-center text-white font-bold text-lg shadow-lg">
+              MR
+            </div>
+            <div class="ml-4">
+              <p class="font-bold text-dark-900 text-lg">María Rodríguez</p>
+              <p class="text-sm text-dark-500">Residential Customer</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="bg-gradient-to-br from-gray-50 to-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100">
+          <div class="flex items-center mb-6">
+            {[...Array(5)].map(() => (
+              <svg class="w-5 h-5 text-secondary-400" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+              </svg>
+            ))}
+          </div>
+          <p class="text-dark-700 mb-8 leading-relaxed text-lg italic">
+            "They installed the system in our company in record time. Exceptional professionalism and quality. Operating costs dropped significantly."
+          </p>
+          <div class="flex items-center pt-6 border-t border-gray-200">
+            <div class="w-14 h-14 bg-gradient-to-br from-secondary-500 to-secondary-700 rounded-2xl flex items-center justify-center text-white font-bold text-lg shadow-lg">
+              CG
+            </div>
+            <div class="ml-4">
+              <p class="font-bold text-dark-900 text-lg">Carlos Gómez</p>
+              <p class="text-sm text-dark-500">Operations Director</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="bg-gradient-to-br from-gray-50 to-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100">
+          <div class="flex items-center mb-6">
+            {[...Array(5)].map(() => (
+              <svg class="w-5 h-5 text-secondary-400" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+              </svg>
+            ))}
+          </div>
+          <p class="text-dark-700 mb-8 leading-relaxed text-lg italic">
+            "The battery system gave us total energy independence. During blackouts we continue operating without problems. Worth every penny invested."
+          </p>
+          <div class="flex items-center pt-6 border-t border-gray-200">
+            <div class="w-14 h-14 bg-gradient-to-br from-primary-500 to-primary-700 rounded-2xl flex items-center justify-center text-white font-bold text-lg shadow-lg">
+              AL
+            </div>
+            <div class="ml-4">
+              <p class="font-bold text-dark-900 text-lg">Ana López</p>
+              <p class="text-sm text-dark-500">Business Owner</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog/Social Media Section -->
+  <section class="section-padding bg-gradient-to-br from-primary-50 to-secondary-50">
+    <div class="container-custom">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <div class="inline-block mb-4">
+          <span class="inline-flex items-center space-x-2 bg-white px-4 py-2 rounded-full text-sm font-semibold text-primary-700 shadow-sm">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M12.316 3.051a1 1 0 01.633 1.265l-4 12a1 1 0 11-1.898-.632l4-12a1 1 0 011.265-.633zM5.707 6.293a1 1 0 010 1.414L3.414 10l2.293 2.293a1 1 0 11-1.414 1.414l-3-3a1 1 0 010-1.414l3-3a1 1 0 011.414 0zm8.586 0a1 1 0 011.414 0l3 3a1 1 0 010 1.414l-3 3a1 1 0 11-1.414-1.414L16.586 10l-2.293-2.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+            </svg>
+            <span>News and Updates</span>
+          </span>
+        </div>
+        <h2 class="text-4xl lg:text-5xl font-display font-bold text-dark-900 mb-6">
+          Follow Us on Social Media
+        </h2>
+        <p class="text-lg text-dark-600">
+          Stay up to date with our projects, solar energy tips and industry news
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+        <!-- Social Post 1 -->
+        <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 group">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img 
+              src="https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?w=800&q=80" 
+              alt="Solar Installation" 
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <div class="p-6">
+            <div class="flex items-center space-x-2 mb-4">
+              <div class="w-8 h-8 bg-gradient-to-br from-primary-500 to-primary-700 rounded-lg flex items-center justify-center">
+                <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                </svg>
+              </div>
+              <span class="text-sm font-semibold text-primary-600">Instagram</span>
+              <span class="text-sm text-gray-400">• 2 days ago</span>
+            </div>
+            <h3 class="text-xl font-bold text-dark-900 mb-3">New Installation in Guadalajara</h3>
+            <p class="text-dark-600 mb-4 leading-relaxed">
+              Another successfully completed project! 15kW system installed in record time. 💚☀️
+            </p>
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="inline-flex items-center text-primary-600 font-semibold hover:gap-2 transition-all duration-300">
+              View on Instagram
+              <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Social Post 2 -->
+        <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 group">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img 
+              src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80" 
+              alt="Solar Tips" 
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <div class="p-6">
+            <div class="flex items-center space-x-2 mb-4">
+              <div class="w-8 h-8 bg-blue-500 rounded-lg flex items-center justify-center">
+                <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M2 5a2 2 0 012-2h7a2 2 0 012 2v4a2 2 0 01-2 2H9l-3 3v-3H4a2 2 0 01-2-2V5z"/>
+                  <path d="M15 7v2a4 4 0 01-4 4H9.828l-1.766 1.767c.28.149.599.233.938.233h2l3 3v-3h2a2 2 0 002-2V9a2 2 0 00-2-2h-1z"/>
+                </svg>
+              </div>
+              <span class="text-sm font-semibold text-blue-600">Facebook</span>
+              <span class="text-sm text-gray-400">• 4 days ago</span>
+            </div>
+            <h3 class="text-xl font-bold text-dark-900 mb-3">Tips to Maximize Your Solar Savings</h3>
+            <p class="text-dark-600 mb-4 leading-relaxed">
+              Discover how to optimize the performance of your photovoltaic system. Read more... 📊
+            </p>
+            <a href="https://facebook.com" target="_blank" rel="noopener" class="inline-flex items-center text-blue-600 font-semibold hover:gap-2 transition-all duration-300">
+              View on Facebook
+              <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Social Post 3 -->
+        <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 group">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img 
+              src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?w=800&q=80" 
+              alt="Green Energy News" 
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <div class="p-6">
+            <div class="flex items-center space-x-2 mb-4">
+              <div class="w-8 h-8 bg-gradient-to-br from-primary-500 to-primary-700 rounded-lg flex items-center justify-center">
+                <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                </svg>
+              </div>
+              <span class="text-sm font-semibold text-primary-600">Instagram</span>
+              <span class="text-sm text-gray-400">• 1 week ago</span>
+            </div>
+            <h3 class="text-xl font-bold text-dark-900 mb-3">Customer of the Month: Commercial Project</h3>
+            <p class="text-dark-600 mb-4 leading-relaxed">
+              Learn about our commercial client's success story and their 75% savings. 🎉
+            </p>
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="inline-flex items-center text-primary-600 font-semibold hover:gap-2 transition-all duration-300">
+              View on Instagram
+              <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section-padding gradient-green text-white relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute top-0 left-0 w-96 h-96 bg-white rounded-full blur-3xl animate-float"></div>
+      <div class="absolute bottom-0 right-0 w-96 h-96 bg-white rounded-full blur-3xl animate-float" style="animation-delay: 2s;"></div>
+      <div class="absolute top-1/2 left-1/2 w-64 h-64 bg-white rounded-full blur-3xl animate-float" style="animation-delay: 4s;"></div>
+    </div>
+    
+    <div class="container-custom relative z-10">
+      <div class="max-w-4xl mx-auto text-center space-y-8">
+        <h2 class="text-4xl lg:text-6xl font-display font-bold leading-tight">
+          Ready to Switch to Solar Energy?
+        </h2>
+        <p class="text-xl md:text-2xl text-gray-100 max-w-3xl mx-auto leading-relaxed">
+          Get a personalized quote with no obligation and discover how much you can save on your electricity bill. It's free!
+        </p>
+        <div class="flex flex-col sm:flex-row gap-6 justify-center items-center pt-6">
+          <a href={`/${lang}/contact`} class="btn-primary bg-white text-primary-600 hover:bg-gray-100 text-lg px-10 py-5 w-full sm:w-auto group shadow-2xl">
+            <span>Request Free Quote</span>
+            <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+            </svg>
+          </a>
+          <a href="tel:+521234567890" class="btn-outline border-white text-white hover:bg-white hover:text-primary-600 text-lg px-10 py-5 w-full sm:w-auto group">
+            <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+            </svg>
+            <span>Call Now</span>
+          </a>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 pt-12 max-w-4xl mx-auto">
+          <div class="text-center">
+            <div class="text-3xl font-bold mb-2">25</div>
+            <div class="text-sm text-gray-200">Year Warranty</div>
+          </div>
+          <div class="text-center">
+            <div class="text-3xl font-bold mb-2">100%</div>
+            <div class="text-sm text-gray-200">Satisfaction</div>
+          </div>
+          <div class="text-center">
+            <div class="text-3xl font-bold mb-2">24/7</div>
+            <div class="text-sm text-gray-200">Support</div>
+          </div>
+          <div class="text-center">
+            <div class="text-3xl font-bold mb-2">0%</div>
+            <div class="text-sm text-gray-200">Down Payment</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px) translateX(0px);
+    }
+    50% {
+      transform: translateY(-20px) translateX(20px);
+    }
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+</style>
